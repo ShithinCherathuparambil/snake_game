@@ -1,0 +1,107 @@
+:root {
+  --bg-top: #fbf0d5;
+  --bg-mid: #ffd9c7;
+  --bg-bottom: #bdd9ff;
+  --panel: rgba(15, 33, 60, 0.85);
+  --panel-accent: #ffd166;
+  --text-main: #f8fbff;
+  --text-soft: #c6ddff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Space Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+  background: radial-gradient(circle at 20% 0%, var(--bg-top), transparent 45%),
+    radial-gradient(circle at 80% 20%, var(--bg-mid), transparent 50%),
+    linear-gradient(160deg, #fff8ef 0%, var(--bg-bottom) 100%);
+  display: grid;
+  place-items: center;
+  color: var(--text-main);
+}
+
+.game-shell {
+  width: min(96vw, 1120px);
+  display: grid;
+  grid-template-columns: minmax(200px, 290px) minmax(300px, 1fr);
+  gap: 1.2rem;
+  align-items: stretch;
+  padding: 1rem;
+}
+
+.hud {
+  border-radius: 24px;
+  padding: 1.2rem;
+  background: var(--panel);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 20px 50px rgba(10, 14, 35, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.hud h1 {
+  font-size: 1.45rem;
+  margin: 0;
+  letter-spacing: 0.03em;
+}
+
+.hud-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.05rem;
+  color: var(--text-soft);
+}
+
+.hud-row strong {
+  color: var(--panel-accent);
+  font-size: 1.15rem;
+}
+
+#start-btn {
+  margin-top: 0.5rem;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.65rem 1rem;
+  font: inherit;
+  font-weight: 700;
+  background: linear-gradient(90deg, #7bffcc, #f5ff7b);
+  color: #12203a;
+  cursor: pointer;
+}
+
+.tips {
+  margin: 0.2rem 0 0;
+  color: #a9c4eb;
+  line-height: 1.4;
+  font-size: 0.92rem;
+}
+
+#game-canvas {
+  width: min(80vw, 768px);
+  height: min(80vw, 768px);
+  max-height: 88vh;
+  border-radius: 22px;
+  border: 4px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 28px 48px rgba(18, 28, 56, 0.3);
+  touch-action: none;
+}
+
+@media (max-width: 900px) {
+  .game-shell {
+    grid-template-columns: 1fr;
+  }
+  .hud {
+    order: 2;
+  }
+  #game-canvas {
+    order: 1;
+    width: 100%;
+    height: auto;
+  }
+}

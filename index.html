@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Snake Rush</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="hud" aria-label="Snake HUD">
+        <h1>Neon Snake Rush</h1>
+        <div class="hud-row">
+          <span>Speed</span>
+          <strong id="speed-label">1.00x</strong>
+        </div>
+        <div class="hud-row">
+          <span>Score</span>
+          <strong id="score-label">0</strong>
+        </div>
+        <div class="hud-row">
+          <span>High Score</span>
+          <strong id="high-score-label">0</strong>
+        </div>
+        <button id="start-btn" type="button">Start Game</button>
+        <p class="tips">Use Arrow keys or WASD. Press F for fullscreen.</p>
+      </section>
+      <canvas id="game-canvas" width="768" height="768" aria-label="Snake game canvas"></canvas>
+    </main>
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
