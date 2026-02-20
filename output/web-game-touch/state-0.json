@@ -1,0 +1,1 @@
+{"coordinateSystem":"origin at top-left, +x right, +y down, grid 24x24","mode":"playing","score":10,"highScore":10,"preyEaten":1,"stepSeconds":0.135,"speedMultiplier":1.037,"direction":{"x":0,"y":1},"snake":[{"x":15,"y":20},{"x":15,"y":19},{"x":15,"y":18},{"x":15,"y":17}],"snakeLength":4,"food":{"x":22,"y":7},"flashTimer":0}

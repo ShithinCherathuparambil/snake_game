@@ -82,6 +82,38 @@ body {
   font-size: 0.92rem;
 }
 
+.touch-controls {
+  display: none;
+  margin-top: 0.5rem;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.touch-middle {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+}
+
+.touch-btn {
+  min-width: 56px;
+  min-height: 56px;
+  border-radius: 14px;
+  border: 1px solid rgba(186, 221, 255, 0.45);
+  background: rgba(17, 43, 77, 0.9);
+  color: #ecf7ff;
+  font: inherit;
+  font-size: 1.35rem;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+}
+
+.touch-btn:active {
+  transform: translateY(1px);
+  background: rgba(44, 88, 132, 0.95);
+}
+
 #game-canvas {
   width: min(80vw, 768px);
   height: min(80vw, 768px);
@@ -103,5 +135,9 @@ body {
     order: 1;
     width: 100%;
     height: auto;
+  }
+  .touch-controls {
+    display: grid;
+    justify-items: center;
   }
 }

@@ -5,6 +5,7 @@ const startBtn = document.getElementById("start-btn");
 const scoreLabel = document.getElementById("score-label");
 const highScoreLabel = document.getElementById("high-score-label");
 const speedLabel = document.getElementById("speed-label");
+const touchButtons = document.querySelectorAll(".touch-btn");
 
 const GRID_SIZE = 24;
 const TILE_SIZE = canvas.width / GRID_SIZE;
@@ -130,6 +131,13 @@ function changeDirection(nextX, nextY) {
   if (state.mode !== "playing") return;
   if (state.dir.x === -nextX && state.dir.y === -nextY) return;
   state.nextDir = { x: nextX, y: nextY };
+}
+
+function handleTouchDirection(dir) {
+  if (dir === "up") changeDirection(0, -1);
+  if (dir === "down") changeDirection(0, 1);
+  if (dir === "left") changeDirection(-1, 0);
+  if (dir === "right") changeDirection(1, 0);
 }
 
 function handleFoodEaten() {
@@ -279,6 +287,15 @@ window.addEventListener("keydown", (event) => {
 startBtn.addEventListener("click", () => {
   resetGame();
 });
+
+for (const button of touchButtons) {
+  const onPress = (event) => {
+    event.preventDefault();
+    handleTouchDirection(button.dataset.dir);
+  };
+  button.addEventListener("pointerdown", onPress);
+  button.addEventListener("touchstart", onPress, { passive: false });
+}
 
 window.render_game_to_text = () => {
   const textState = {

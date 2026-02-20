@@ -25,3 +25,8 @@ Original prompt: Build and iterate a playable web game in this workspace, valida
 - Playwright artifacts:
   - `/Users/shithin/workspace/web_snake_game/output/web-game-fix`
   - `/Users/shithin/workspace/web_snake_game/output/web-game-fix-safe`
+- Added mobile/tablet on-screen directional controls (up/down/left/right) in HUD.
+- Wired touch/pointer events to the same movement logic used by keyboard input.
+- Added responsive D-pad controls for tablet/mobile (`.touch-controls`) with Up/Left/Down/Right buttons.
+- Verified gameplay loop still works via Playwright (`output/web-game-touch` states).
+- Captured tablet-size screenshot proving controls render in responsive view: `/Users/shithin/workspace/web_snake_game/output/mobile-controls.png`.
