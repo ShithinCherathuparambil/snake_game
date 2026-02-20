@@ -30,3 +30,6 @@ Original prompt: Build and iterate a playable web game in this workspace, valida
 - Added responsive D-pad controls for tablet/mobile (`.touch-controls`) with Up/Left/Down/Right buttons.
 - Verified gameplay loop still works via Playwright (`output/web-game-touch` states).
 - Captured tablet-size screenshot proving controls render in responsive view: `/Users/shithin/workspace/web_snake_game/output/mobile-controls.png`.
+- Repositioned touch controls in mobile/tablet layout to sit between canvas and HUD/score panel.
+- Updated responsive ordering: canvas (1), controls (2), HUD (3).
+- Verification screenshot: `/Users/shithin/workspace/web_snake_game/output/mobile-controls-between.png`.

@@ -84,9 +84,10 @@ body {
 
 .touch-controls {
   display: none;
-  margin-top: 0.5rem;
+  margin: 0.2rem 0;
   align-items: center;
   gap: 0.45rem;
+  justify-items: center;
 }
 
 .touch-middle {
@@ -129,7 +130,7 @@ body {
     grid-template-columns: 1fr;
   }
   .hud {
-    order: 2;
+    order: 3;
   }
   #game-canvas {
     order: 1;
@@ -138,6 +139,6 @@ body {
   }
   .touch-controls {
     display: grid;
-    justify-items: center;
+    order: 2;
   }
 }

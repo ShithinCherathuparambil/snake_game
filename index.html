@@ -27,16 +27,16 @@
         </div>
         <button id="start-btn" type="button">Start Game</button>
         <p class="tips">Use Arrow keys or WASD. Press F for fullscreen.</p>
-        <section class="touch-controls" aria-label="Mobile direction controls">
-          <button id="touch-up" class="touch-btn" type="button" data-dir="up" aria-label="Move up">↑</button>
-          <div class="touch-middle">
-            <button id="touch-left" class="touch-btn" type="button" data-dir="left" aria-label="Move left">←</button>
-            <button id="touch-down" class="touch-btn" type="button" data-dir="down" aria-label="Move down">↓</button>
-            <button id="touch-right" class="touch-btn" type="button" data-dir="right" aria-label="Move right">→</button>
-          </div>
-        </section>
       </section>
       <canvas id="game-canvas" width="768" height="768" aria-label="Snake game canvas"></canvas>
+      <section class="touch-controls" aria-label="Mobile direction controls">
+        <button id="touch-up" class="touch-btn" type="button" data-dir="up" aria-label="Move up">↑</button>
+        <div class="touch-middle">
+          <button id="touch-left" class="touch-btn" type="button" data-dir="left" aria-label="Move left">←</button>
+          <button id="touch-down" class="touch-btn" type="button" data-dir="down" aria-label="Move down">↓</button>
+          <button id="touch-right" class="touch-btn" type="button" data-dir="right" aria-label="Move right">→</button>
+        </div>
+      </section>
     </main>
     <script type="module" src="game.js"></script>
   </body>
